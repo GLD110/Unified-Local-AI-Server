@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+llama-cpp-python
+diffusers
+transformers
+accelerate
+torch
+onnxruntime
+pillow
